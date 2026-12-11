@@ -11,8 +11,9 @@
   url: /meaningful-colorization-of-scanning-electron-microscope-images/
 - title: net_designer
   url: /net_designer/
-- title: Blog
-  url: /blog/
+# Blog is hidden from the menu for now. To show it, uncomment the next two lines.
+# - title: Blog
+#   url: /blog/
 - title: VMESA
   url: /vmesa/
   children:
