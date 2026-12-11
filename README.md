@@ -37,8 +37,6 @@ The URLs match the old WordPress site, so existing links keep working.
    `baseurl` in `_config.yml` is empty. If you ever drop the custom domain, delete `CNAME`
    and set `baseurl: "/amberlauercoles.github.io"`, or the links will break.
 
-`amberlauer-coles.WordPress.2026-02-16.xml` is the WordPress export the site was copied
-from. It is kept in the repository but left out of the published site.
 
 ### Using amberlauercoles.com
 
