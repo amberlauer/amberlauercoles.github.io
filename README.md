@@ -33,10 +33,9 @@ The URLs match the old WordPress site, so existing links keep working.
 1. Push this folder to a GitHub repository.
 2. In the repository, open **Settings → Pages**, set **Source** to *Deploy from a branch*,
    pick `main` and `/ (root)`, and save. The site appears at the address shown there.
-3. Until the custom domain below is set up, the site lives at
-   https://amberlauer.github.io/amberlauercoles.github.io/, which is why `_config.yml` has
-   `baseurl: "/amberlauercoles.github.io"`. **Change it to `baseurl: ""` when you switch
-   to amberlauercoles.com**, or the links will break.
+3. The site uses the custom domain amberlauercoles.com (set by the `CNAME` file), so
+   `baseurl` in `_config.yml` is empty. If you ever drop the custom domain, delete `CNAME`
+   and set `baseurl: "/amberlauercoles.github.io"`, or the links will break.
 
 `amberlauer-coles.WordPress.2026-02-16.xml` is the WordPress export the site was copied
 from. It is kept in the repository but left out of the published site.

@@ -5,8 +5,8 @@ author: Amber Lauer-Coles
 
 # If the site is served from https://<user>.github.io/<repo>/, set baseurl to "/<repo>".
 # If it uses a custom domain (e.g. amberlauercoles.com) or a <user>.github.io repo, leave it empty.
-baseurl: "/amberlauercoles.github.io"  # set to "" once amberlauercoles.com points here
-url: ""
+baseurl: ""
+url: "https://amberlauercoles.com"
 
 header_image: /assets/images/cropped-sunx-1.jpg
 
