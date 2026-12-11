@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="entry post">
+  <h1 class="entry-title">{{ page.title }}</h1>
+  <p class="entry-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  <div class="entry-content">
+    {{ content }}
+  </div>
+  <nav class="post-nav" aria-label="More posts">
+    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>Older</span>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+  <p class="back-to-blog"><a href="{{ '/blog/' | relative_url }}">&larr; All posts</a></p>
+</article>

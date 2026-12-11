@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+  {% feed_meta %}
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
@@ -24,6 +25,7 @@
       {% for item in site.data.navigation %}
       {% assign active = false %}
       {% if page.url == item.url %}{% assign active = true %}{% endif %}
+      {% if item.url == '/blog/' and page.collection == 'posts' %}{% assign active = true %}{% endif %}
       {% for child in item.children %}{% if page.url == child.url %}{% assign active = true %}{% endif %}{% endfor %}
       <li class="{% if item.children %}has-children{% endif %}{% if active %} current{% endif %}">
         <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>

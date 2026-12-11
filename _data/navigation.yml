@@ -11,6 +11,8 @@
   url: /meaningful-colorization-of-scanning-electron-microscope-images/
 - title: net_designer
   url: /net_designer/
+- title: Blog
+  url: /blog/
 - title: VMESA
   url: /vmesa/
   children:

@@ -69,12 +69,12 @@ h1 { font-size: 2em; } h2 { font-size: 1.5em; } h3 { font-size: 1.25em; } h4 { f
 .main-navigation .menu { max-width: 1040px; margin: 0 auto; display: flex; flex-wrap: wrap; padding: 0 1.5em; }
 .menu > li { position: relative; display: flex; align-items: center; }
 .menu > li + li::before { content: "/"; color: #555; padding: 0 2px; }
-.main-navigation a { display: block; color: #b3b3b3; padding: 17px 20px; }
+.main-navigation a { display: block; color: #b3b3b3; padding: 17px 15px; }
 .main-navigation a:hover, .main-navigation a:focus,
 .main-navigation .current > a, .main-navigation a[aria-current] { color: #fff; text-decoration: none; }
 .submenu-toggle {
   background: none; border: 0; color: #b3b3b3; cursor: pointer;
-  padding: 17px 10px 17px 0; margin-left: -14px;
+  padding: 17px 8px 17px 0; margin-left: -10px;
 }
 .submenu-toggle::after { content: ""; display: inline-block; border: 5px solid transparent; border-top-color: currentColor; transform: translateY(3px); }
 .sub-menu {
@@ -159,3 +159,19 @@ blockquote { border-left: 4px solid var(--accent); margin: 1em 0; padding-left: 
   .gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
   .lightbox { padding: 3em 1em; }
 }
+
+/* Blog */
+.entry-meta { color: var(--muted); font: 600 13px/1.5 "Raleway", sans-serif; letter-spacing: .1em; text-transform: uppercase; margin: -1.2em 0 2em; }
+.post .entry-content img { display: block; margin: 1em 0; }
+.post-nav { display: flex; justify-content: space-between; gap: 2em; margin-top: 2em; }
+.post-nav a { display: block; max-width: 48%; color: var(--heading); font-weight: 700; }
+.post-nav span { display: block; color: var(--muted); font: 600 12px/1.6 "Raleway", sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.post-nav .next { margin-left: auto; text-align: right; }
+.back-to-blog { margin-top: 2em; }
+.blog-intro { color: var(--muted); }
+.year-index { display: flex; flex-wrap: wrap; gap: .4em 1em; font: 600 14px/1.6 "Raleway", sans-serif; margin-bottom: 1em; }
+.year-heading { border-bottom: 2px solid #f0f0f0; padding-bottom: .3em; }
+.year-heading span { color: var(--muted); font-size: .55em; font-weight: 600; letter-spacing: .05em; margin-left: .4em; }
+.post-list { list-style: none; padding: 0; margin: 0 0 1em; }
+.post-list li { display: flex; gap: 1em; padding: .35em 0; border-bottom: 1px solid #f5f5f5; }
+.post-list time { flex: 0 0 4.5em; color: var(--muted); font-size: .9em; padding-top: .1em; }

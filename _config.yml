@@ -10,5 +10,17 @@ url: "https://amberlauercoles.com"
 
 header_image: /assets/images/cropped-sunx-1.jpg
 
+# Blog
+permalink: /blog/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: post
+
 exclude:
   - README.md
