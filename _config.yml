@@ -1,0 +1,15 @@
+# Site settings — edit these and GitHub Pages rebuilds the site automatically.
+title: Amber Lauer-Coles
+description: Scientist S2 at Savannah River National Laboratory (SRNL).
+author: Amber Lauer-Coles
+
+# If the site is served from https://<user>.github.io/<repo>/, set baseurl to "/<repo>".
+# If it uses a custom domain (e.g. amberlauercoles.com) or a <user>.github.io repo, leave it empty.
+baseurl: "/amberlauercoles.github.io"  # set to "" once amberlauercoles.com points here
+url: ""
+
+header_image: /assets/images/cropped-sunx-1.jpg
+
+exclude:
+  - README.md
+  - amberlauer-coles.WordPress.2026-02-16.xml

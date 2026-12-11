@@ -1,0 +1,20 @@
+# Main menu. Items with "children" become a dropdown.
+- title: Home
+  url: /
+- title: Contact
+  url: /contact/
+- title: Research
+  url: /research/
+- title: Publications
+  url: /publications/
+- title: False Color SEM
+  url: /meaningful-colorization-of-scanning-electron-microscope-images/
+- title: net_designer
+  url: /net_designer/
+- title: VMESA
+  url: /vmesa/
+  children:
+    - title: Download
+      url: /download-2/
+    - title: How To
+      url: /how-to-2/
